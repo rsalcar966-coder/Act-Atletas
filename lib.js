@@ -96,6 +96,24 @@ function ordenar(criterio, atletas) {
     imprimir_tabla(AtletasOrdenados);
 }
 
+function mostrar_info(){
+
+}
+
+function mejorar_marca(atletas){
+    let dorsal = window.prompt("Introduce el dorsal del atleta: ");
+    let atleta = atletas.find(atleta => atleta.dorsal == dorsal);
+    if (atleta) {
+        let nueva_marca = parseFloat(window.prompt("Introduce la nueva marca: "));
+        atleta.mejor_marca = nueva_marca;
+        imprimir_tabla(atletas);
+    }
+}
+
+function eliminar_duplicados(atletas){ 
+
+}
+
 function vaciar_tabla() {
     const cuerpo_tabla = document.getElementById("cuerpo-tabla-atletas");
     cuerpo_tabla.textContent = "";

@@ -15,14 +15,11 @@
     
     <section class="panel-controles">
         <div class="busqueda">
-            <input type="text" id="input-busqueda" placeholder="Buscar atleta por nombre o especialidad...">
-            <button onclick="filtrar_atletas(atletas)" id="btn-buscar">Filtrar atletas</button>
             <button onclick="buscar_categoria(atletas)" id="btn-menor">Ver por categoría</button>
         </div>
 
         <div class="acciones">
-            <button onclick="mejor_marca(atletas)" id="btn-mayor">Mejor marca personal</button>
-            <button onclick="atletas_categoria(atletas)" id="btn-menor">Ver por categoría</button>
+            <button onclick="mejorar_marca(atletas)" id="btn-mayor">Mejorar marca personal</button>
             <button onclick="contar_inscritos(atletas)" id="btn-total">Total de atletas</button>
             <button onclick="edad_media(atletas)" id="btn-total">Edad media</button>
             <button onclick="atleta_mayor(atletas)" id="btn-mayor">Atleta con mayor edad</button>
@@ -52,7 +49,7 @@
                 <th>Categoría</th>
                 <th>Edad</th>
                 <th>Especialidad</th>
-                <th>Licencia</th>
+                <th>Dorsal</th>
                 <th>Marca personal (minutos)</th>
 
             </tr>
@@ -61,6 +58,6 @@
             <!-- Los atletas se insertarán dinámicamente aquí -->
         </tbody>
     </table>
-
+        <p>Se muestran n de x atletas registrados</p>
 </body>
 </html>
